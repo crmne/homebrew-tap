@@ -1,15 +1,15 @@
 class Cww < Formula
   desc "Chat with Work Desktop app, terminal interface and background agent"
   homepage "https://github.com/crmne/chatwithwork-desktop"
-  version "0.20.0"
+  version "0.20.1"
   license "GPL-3.0-only"
 
   on_macos do
     # The bundled Node runtime needs macOS 13.5 (Homebrew names only Ventura).
     depends_on macos: :ventura
     # Universal CLI and app bundle, signed with Developer ID and notarized.
-    url "https://github.com/crmne/chatwithwork-desktop/releases/download/v0.20.0/Chat-with-Work-Desktop-0.20.0-macOS-universal.tar.gz"
-    sha256 "9793d46479d22a75b9f8701d964fe110757a241dd35afc7e7f5448002545e501"
+    url "https://github.com/crmne/chatwithwork-desktop/releases/download/v0.20.1/Chat-with-Work-Desktop-0.20.1-macOS-universal.tar.gz"
+    sha256 "e145df007af006332b8098cb7cfdc622890055dfb169c1b080565c3bc7b2d543"
   end
 
   on_linux do
@@ -19,12 +19,12 @@ class Cww < Formula
     # The window is a WebKitGTK 4.1 web view, which Homebrew doesn't carry:
     # the app uses the distribution's (see caveats).
     on_intel do
-      url "https://github.com/crmne/chatwithwork-desktop/releases/download/v0.20.0/Chat-with-Work-Desktop-0.20.0-Linux-x86_64.tar.gz"
-      sha256 "a6c187fb6725685569ae37ee1aed7c698f870017247eebe4109c430e522f3917"
+      url "https://github.com/crmne/chatwithwork-desktop/releases/download/v0.20.1/Chat-with-Work-Desktop-0.20.1-Linux-x86_64.tar.gz"
+      sha256 "158e4bf746c3802a25f019577a1154e910d5df079899d286a94a2fe211a15acb"
     end
     on_arm do
-      url "https://github.com/crmne/chatwithwork-desktop/releases/download/v0.20.0/Chat-with-Work-Desktop-0.20.0-Linux-aarch64.tar.gz"
-      sha256 "e29af083ecb74b336a6f990641c6101d1bd6b0f721014c28418f59a32ac57c59"
+      url "https://github.com/crmne/chatwithwork-desktop/releases/download/v0.20.1/Chat-with-Work-Desktop-0.20.1-Linux-aarch64.tar.gz"
+      sha256 "742c2c370dec133fefb4e7124873b1707f2d338380a8311cc43462e629cf6e56"
     end
   end
 

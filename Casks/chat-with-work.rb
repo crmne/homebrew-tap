@@ -1,6 +1,6 @@
 cask "chat-with-work" do
-  version "0.20.1"
-  sha256 "f0b3b641b80e4f0e88d8decef31c6046e1690c49c0b752a7c1e2170e64697c7d"
+  version "0.20.2"
+  sha256 "bc1420a13b35b2fb36077fb091912861e8e4fabb95f7e46eb359edde0840630e"
 
   url "https://github.com/crmne/chatwithwork-desktop/releases/download/v#{version}/Chat-with-Work-Desktop-#{version}-macOS-universal.dmg"
   name "Chat with Work Desktop"

@@ -1,6 +1,6 @@
 cask "tonepush" do
-  version "0.12.1"
-  sha256 "9095dc403721b27550c1618bad80395bdbc87128be6f8c7799efa5b83db15102"
+  version "0.12.2"
+  sha256 "3687db128a2991d3db1fe63da31560c2bdc1dad4a67b9ba4dc698b3c602b645a"
 
   url "https://github.com/crmne/tonepush/releases/download/v#{version}/tonepush-v#{version}-macos-universal.dmg"
   name "TonePush"

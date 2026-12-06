@@ -1,8 +1,8 @@
 class Tonepush < Formula
   desc "Editor and tone library for Line 6 HX pedals and the StompStation PRO"
   homepage "https://tonepush.rocks"
-  url "https://github.com/crmne/tonepush/releases/download/v0.12.2/tonepush-v0.12.2-macos-universal.tar.gz"
-  sha256 "bed7d950cc670e26cdc99635f95f1f485f2267b56ea67154185ceee6d476b46a"
+  url "https://github.com/crmne/tonepush/releases/download/v0.13.0/tonepush-v0.13.0-macos-universal.tar.gz"
+  sha256 "8291347e7052d8fcf2fff432ca139a55e35536f22c07c1dae6e932743893fc65"
   license "MIT"
 
   livecheck do

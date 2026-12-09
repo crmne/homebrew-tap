@@ -1,6 +1,6 @@
 cask "zapfast" do
-  version "0.21.3"
-  sha256 "f469c913dd16e1ec9542234bca56ec7251a3dac027fa25844d7654956e61b7f3"
+  version "0.22.0"
+  sha256 "1bc3f2904a2d17b2d08fc4d1d1485c4bc93fa80ea1f53b885082caf87b649913"
 
   url "https://github.com/crmne/zapfast/releases/download/v#{version}/zapfast-v#{version}-macos-universal.dmg"
   name "ZapFast"

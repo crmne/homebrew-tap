@@ -1,6 +1,6 @@
 cask "spotifast" do
-  version "0.18.0"
-  sha256 "4b4709516c6fe826c96a4d38fd5518a15eae8956882a72b976c3215caf1d9123"
+  version "0.19.0"
+  sha256 "af71ce6ba34f0c549f7408576da1711e782a256c8eecead019acc79f67f17836"
 
   url "https://github.com/crmne/spotifast/releases/download/v#{version}/spotifast-v#{version}-macos-universal.dmg"
   name "Spotifast"

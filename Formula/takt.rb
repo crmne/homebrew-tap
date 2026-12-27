@@ -1,26 +1,26 @@
 class Takt < Formula
   desc "Agent-native job scheduler for your software factory"
   homepage "https://takt.now"
-  version "0.4.2"
+  version "0.4.3"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/crmne/takt/releases/download/v0.4.2/takt_0.4.2_darwin_arm64.tar.gz"
-      sha256 "035348dd80b2d7d7ad507aeb7eea642c996a10f70c9b245fc11ef684d7fd938e"
+      url "https://github.com/crmne/takt/releases/download/v0.4.3/takt_0.4.3_darwin_arm64.tar.gz"
+      sha256 "57045c667b68e88fecc9d1c1ad64bcacb3884df0c3ca1487ff376f5628136418"
     else
-      url "https://github.com/crmne/takt/releases/download/v0.4.2/takt_0.4.2_darwin_amd64.tar.gz"
-      sha256 "73cfc11e82b0d7a2d75fe61ec985cc5bb0bd4ad3185f42f67d91aaa57b6227bb"
+      url "https://github.com/crmne/takt/releases/download/v0.4.3/takt_0.4.3_darwin_amd64.tar.gz"
+      sha256 "5f1d35af4a2503d234b75484ee14fe0d72cdd7f2c21045ac69cbb9629f7a421d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/crmne/takt/releases/download/v0.4.2/takt_0.4.2_linux_arm64.tar.gz"
-      sha256 "342bbfadfe6cd585a9f8b5544053bd49fc6675c5d7271b5950c4ded6abbb7306"
+      url "https://github.com/crmne/takt/releases/download/v0.4.3/takt_0.4.3_linux_arm64.tar.gz"
+      sha256 "0a4b69ec531ffb626e727a08cb4147ce579029b0cd284d5e39ab44895be94225"
     else
-      url "https://github.com/crmne/takt/releases/download/v0.4.2/takt_0.4.2_linux_amd64.tar.gz"
-      sha256 "2a3eb9c1b91fb97cadfb3084061bc6b1790d29568292c287aba60d530d1614af"
+      url "https://github.com/crmne/takt/releases/download/v0.4.3/takt_0.4.3_linux_amd64.tar.gz"
+      sha256 "4f6fd665ac2f3bf399b3e3d3e79a4dd264b12b578dbb6eaef5ced6488bcc4c27"
     end
   end
 
